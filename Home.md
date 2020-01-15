@@ -12,3 +12,13 @@ If you need to implement a dynamic dashboard which will be using a large amount 
 
 * ### What's different from a Recyclerview with a GridLayoutManager?
 One of the drawbacks of the GridLayoutManager, the grids are constant and can't be resized. On the other hand, TableView calculates each column width according to the largest one. So, you don't have to set a constant column width value. ( You can also set constant width value for the desired column using TableView helper functions.) 
+
+## Features
+
+  - [x] Each column width value can be calculated automatically considering the largest one
+  - [x] Setting your own model class to displayed in a table view easily.
+  - [x] TableView has an action listener interface to listen to user touch interaction for each cell.
+  - [x] TableView columns can be sorted in ascending or descending order.
+  - [x] Hiding & Showing the row and the column is pretty easy. 
+  - [x] Filtering by more than one data.
+  - [x] Pagination functionality.
