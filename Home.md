@@ -1,15 +1,11 @@
 <div align="center">
 <img src="https://raw.githubusercontent.com/evrencoskun/TableViewSample/master/art/Logo-5.png" >
 
-Welcome to the Documentation of the TableView library.
+#### Welcome to the Documentation of the TableView library.
 </div>
 
 ### What is the TableView? 
 TableView is a powerful open-sourced Android library for displaying complex data structures and rendering tabular data composed of rows, columns and cells.
-
-<p align="center">
-      <img src="https://raw.githubusercontent.com/evrencoskun/TableViewSample/master/art/structure.png">
-</p>
 
 ### Why TableView? 
 
@@ -18,6 +14,10 @@ If you need to implement a dynamic dashboard which will be using a large amount 
 
 * #### What's different from a Recyclerview with a GridLayoutManager?
 One of the drawbacks of the GridLayoutManager, the grids are constant and can't be resized. On the other hand, TableView calculates each column width according to the largest one. So, you don't have to set a constant column width value. ( You can also set constant width value for the desired column using TableView helper functions.) 
+
+<p align="center">
+      <img src="https://raw.githubusercontent.com/evrencoskun/TableViewSample/master/art/structure.png">
+</p>
 
 * #### Features
 
