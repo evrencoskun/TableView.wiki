@@ -1,6 +1,13 @@
 To display your data on TableView, first of all, you need to create a TableView object. 
 
-#### XML 
+1. ##### Programmatically 
+
+```
+TableView tableView = new TableView(getContext());
+```
+
+
+2. ##### XML 
 
 ``` 
 <com.evrencoskun.tableview.TableView
@@ -31,8 +38,17 @@ As default constants can be set programmatically, it can be set by also using xm
 xmlns:app="http://schemas.android.com/apk/res-auto"
 ```
 
-#### Programmatically 
+##### List of defined attributes
 
-```
-TableView tableView = new TableView(getContext());
-```
+ - `row_header_width`  format="dimension"
+ - `column_header_height`  format="dimension"
+ - `selected_color`  format="color"
+ - `unselected_color`  format="color"
+ - `shadow_color`  format="color"
+ - `separator_color`  format="color"
+ - `show_vertical_separator`  format="boolean"
+ - `show_horizontal_separator`  format="boolean"
+ - `allow_click_inside_cell`  format="boolean"
+ - `allow_click_inside_row_header`  format="boolean"
+ - `allow_click_inside_column_header`  format="boolean"
+
