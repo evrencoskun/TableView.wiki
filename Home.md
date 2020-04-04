@@ -28,3 +28,5 @@ One of the drawbacks of the GridLayoutManager, the grids are constant and can't 
   - [x] Hiding & Showing the row and the column is pretty easy. 
   - [x] Filtering by more than one data.
   - [x] Pagination functionality.
+  - [x] Support from Android API 14 upwards
+
